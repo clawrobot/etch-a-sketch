@@ -1,1 +1,2 @@
 # etch-a-sketch
+Etch a sketch project dones as a part of The Odin Project couorse at the end of the Foundations course. This project will demonstrate my current HTML, CSS, ans javascript capabilities. 
